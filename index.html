@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlética Fúria XV de Março - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__container">
+      <a href="index.html" class="logo">
+        <img src="img/Escudo - Fúria.png" alt="Logo" class="logo__img">
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html" class="main-nav__link active-link">Home</a>
+        <a href="atletica.html" class="main-nav__link">Atlética</a>
+        <a href="modalidades.html" class="main-nav__link">Modalidades</a>
+        <a href="diretoria.html" class="main-nav__link">Diretoria</a>
+        <a href="noticias.html" class="main-nav__link">Notícias</a>
+        <a href="parceiros.html" class="main-nav__link">Parceiros</a>
+        <a href="contato.html" class="main-nav__link">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.instagram.com/atleticafuriaxv/" class="btn btn--primary" target="_blank">Seja Sócio</a>
+        <button id="mobile-menu-button" class="mobile-menu-trigger" aria-label="Abrir menu">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" width="28" height="28">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="atletica.html">Atlética</a>
+      <a href="modalidades.html">Modalidades</a>
+      <a href="diretoria.html">Diretoria</a>
+      <a href="noticias.html">Notícias</a>
+      <a href="parceiros.html">Parceiros</a>
+      <a href="contato.html">Contato</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner">
+      <video playsinline autoplay muted loop id="bg-video">
+        <source src="img/Swift Glitch Logo_free (1).mp4" type="video/mp4">
+      </video>
+      <div class="banner-content fade-in">
+        <span class="banner-badge">Desde 2009</span>
+        <h1 class="banner-content__title">Atlética Fúria XV de Março</h1>
+        <p>Orgulho, tradição, raça e integração universitária representando a UTFPR-CP.</p>
+        <div class="banner-actions">
+          <a href="atletica.html" class="btn btn--primary">Conheça a Fúria</a>
+          <a href="modalidades.html" class="btn btn--outline">Ver Modalidades</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALOURADA DESTAQUE -->
+    <section class="calourada-destaque">
+      <div class="calourada-overlay"></div>
+
+      <div class="container calourada-content fade-in">
+        <span class="calourada-badge">EVENTO OFICIAL</span>
+
+        <h2>CALOURADA FÚRIA</h2>
+        <h1>DE VOLTA PARA 2016</h1>
+
+        <p class="calourada-data"> 28 de Março</p>
+
+        <div class="countdown countdown--premium">
+          <div class="countdown-box">
+            <span id="dias">00</span>
+            <p>Dias</p>
+          </div>
+          <div class="countdown-box">
+            <span id="horas">00</span>
+            <p>Horas</p>
+          </div>
+          <div class="countdown-box">
+            <span id="minutos">00</span>
+            <p>Min</p>
+          </div>
+          <div class="countdown-box">
+            <span id="segundos">00</span>
+            <p>Seg</p>
+          </div>
+        </div>
+
+        <p class="calourada-desc">
+          A maior calourada da Fúria está chegando. Prepare-se para uma noite histórica,
+          cheia de nostalgia, energia e muita loucura.
+        </p>
+
+        <div class="calourada-actions">
+          <a href="#" class="btn btn--primary">Garantir ingresso</a>
+          <a href="#explore-site" class="btn btn--outline">Ver mais</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="explore-site">
+      <div class="container">
+        <h2 class="section-title">Explore o <span class="highlight">Site</span></h2>
+        <p class="section-subtitle">Navegue pelas páginas da atlética e conheça nossa história, equipes, diretoria, notícias e parceiros.</p>
+        <div class="preview-grid">
+          <a href="atletica.html" class="preview-card fade-in"><i class="fa-solid fa-shield-halved"></i><h3>Atlética</h3><p>História, missão e essência da Fúria.</p></a>
+          <a href="modalidades.html" class="preview-card fade-in"><i class="fa-solid fa-futbol"></i><h3>Modalidades</h3><p>Conheça os esportes que representam a atlética.</p></a>
+          <a href="diretoria.html" class="preview-card fade-in"><i class="fa-solid fa-users"></i><h3>Diretoria</h3><p>Todos os setores organizados de forma premium.</p></a>
+          <a href="noticias.html" class="preview-card fade-in"><i class="fa-solid fa-bullhorn"></i><h3>Notícias</h3><p>Seletivas, avisos e resultados da Fúria.</p></a>
+          <a href="parceiros.html" class="preview-card fade-in"><i class="fa-solid fa-handshake"></i><h3>Parceiros</h3><p>Quem fortalece a caminhada da Fúria.</p></a>
+          <a href="contato.html" class="preview-card fade-in"><i class="fa-solid fa-envelope"></i><h3>Contato</h3><p>Entre em contato com a atlética.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-box fade-in">
+        <h2>Faça parte da Fúria</h2>
+        <p>Seja atleta, parceiro, apoiador ou sócio e fortaleça ainda mais o esporte universitário da UTFPR-CP.</p>
+        <div class="cta-actions">
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" class="btn btn--primary">Instagram Oficial</a>
+          <a href="contato.html" class="btn btn--outline">Fale Conosco</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-column">
+        <h3>AAAE XV de Março</h3>
+        <p>Atlética Fúria XV de Março — tradição, integração e orgulho universitário.</p>
+      </div>
+
+      <div class="footer-column">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="atletica.html">Atlética</a></li>
+          <li><a href="modalidades.html">Modalidades</a></li>
+          <li><a href="diretoria.html">Diretoria</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Redes</h3>
+        <div class="social-links">
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@aaaefuria" target="_blank"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com/atleticafuriaxv/?locale=pt_BR" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="copyright">&copy; 2026 AAAE XV de Março - Fúria.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <script>
+    const dataEvento = new Date("2026-03-28T23:59:59").getTime();
+
+    const contador = setInterval(() => {
+      const agora = new Date().getTime();
+      const distancia = dataEvento - agora;
+
+      if (distancia <= 0) {
+        clearInterval(contador);
+        document.querySelector(".countdown--premium").innerHTML =
+          '<div class="countdown-live">🔥 O EVENTO CHEGOU 🔥</div>';
+        return;
+      }
+
+      const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
+      const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
+      const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
+
+      document.getElementById("dias").textContent = String(dias).padStart(2, "0");
+      document.getElementById("horas").textContent = String(horas).padStart(2, "0");
+      document.getElementById("minutos").textContent = String(minutos).padStart(2, "0");
+      document.getElementById("segundos").textContent = String(segundos).padStart(2, "0");
+    }, 1000);
+  </script>
+</body>
+</html>
