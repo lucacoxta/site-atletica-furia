@@ -3,49 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Parceiros - Fúria</title>
+  <title>Parceiros | Atlética Fúria XV de Março</title>
+  <meta name="description" content="Projetos e iniciativas que caminham junto com a Atlética Fúria XV de Março.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Parceiros | Atlética Fúria XV de Março">
+  <meta property="og:description" content="Projetos e iniciativas que caminham junto com a Atlética Fúria XV de Março.">
+  <meta property="og:image" content="https://lucacoxta.github.io/site-atletica-furia/docs/preview.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
-<body>
+<body class="page-parceiros">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="header">
-    <div class="container header__container">
-      <a href="index.html" class="logo"><img src="img/Escudo - Fúria.png" alt="Logo" class="logo__img"></a>
-      <nav class="main-nav">
-        <a href="index.html" class="main-nav__link">Home</a>
-        <a href="atletica.html" class="main-nav__link">Atlética</a>
-        <a href="modalidades.html" class="main-nav__link">Modalidades</a>
-        <a href="diretoria.html" class="main-nav__link">Diretoria</a>
-        <a href="noticias.html" class="main-nav__link">Notícias</a>
-        <a href="parceiros.html" class="main-nav__link active-link">Parceiros</a>
-        <a href="contato.html" class="main-nav__link">Contato</a>
+    <div class="container header__bar">
+      <a href="index.html" class="brand" aria-label="Fúria XV de Março, página inicial">
+        <img src="img/escudo.png" alt="" width="44" height="44">
+        <span><strong>Fúria</strong> XV de Março</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="atletica.html">Atlética</a>
+        <a href="modalidades.html">Modalidades</a>
+        <a href="diretoria.html">Diretoria</a>
+        <a href="noticias.html">Notícias</a>
+        <a href="parceiros.html" class="is-active" aria-current="page">Parceiros</a>
+        <a href="contato.html">Contato</a>
+        <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="btn btn--primary nav__cta">Seja sócio</a>
       </nav>
-      <div class="header-actions"><a href="https://www.instagram.com/atleticafuriaxv/" class="btn btn--primary" target="_blank">Seja Sócio</a><button id="mobile-menu-button" class="mobile-menu-trigger" aria-label="Abrir menu"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg></button></div>
-    </div>
-    <div id="mobile-menu" class="mobile-menu">
-      <a href="index.html">Home</a><a href="atletica.html">Atlética</a><a href="modalidades.html">Modalidades</a><a href="diretoria.html">Diretoria</a><a href="noticias.html">Notícias</a><a href="parceiros.html">Parceiros</a><a href="contato.html">Contato</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main class="page-main">
-    <section class="page-hero small-hero"><div class="container fade-in"><h1>Parceiros</h1><p>Quem fortalece a caminhada da Fúria.</p></div></section>
+  <main id="conteudo">
+    <section class="page-hero">
+      
+      <div class="container page-hero__content reveal">
+        <p class="eyebrow">Juntos somos mais</p>
+        <h1><span class="hl">Parceiros</span></h1>
+        <p>Quem fortalece a caminhada da Fúria.</p>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
-        <h2 class="section-title">Nossos <span class="highlight">Parceiros</span></h2>
-        <p class="section-subtitle">Marcas, projetos e iniciativas que caminham junto com a Fúria.</p>
-        <div class="parceiros-logos fade-in">
-          <img src="img/Fúria - e sports.png" alt="Fúria E-Sports">
-          <img src="img/Bateria - furia.png" alt="Bateria Fúria">
-          <img src="img/tofa.jpg" alt="TOFA">
+        <div class="partners">
+          <article class="partner reveal"><img src="img/furia-esports.png" alt="Logo da Fúria E-Sports" loading="lazy"><h3>Fúria E-Sports</h3><p>A equipe de esportes eletrônicos da Fúria.</p></article>
+          <article class="partner reveal"><img src="img/bateria-furiosa.png" alt="Logo da Bateria Furiosa" loading="lazy"><h3>Bateria Furiosa</h3><p>A bateria que leva o som da Fúria para os jogos e eventos.</p></article>
+          <article class="partner reveal"><img src="img/torcida-tofa.jpg" alt="Logo da Torcida Organizada Febre Amarela" loading="lazy"><h3>Torcida Febre Amarela</h3><p>A torcida organizada que empurra a Fúria na arquibancada.</p></article>
+        </div>
+        <div class="cta cta--slim reveal">
+          <div>
+            <h2>Quer ser parceiro da Fúria?</h2>
+            <p>Sua marca junto da comunidade universitária da UTFPR-CP, em jogos, festas e nas redes da atlética.</p>
+          </div>
+          <div class="actions"><a href="contato.html" class="btn btn--dark">Quero ser parceiro</a></div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer"><div class="container"><div class="copyright">&copy; 2026 AAAE XV de Março - Fúria.</div></div></footer>
-  <script src="script.js"></script>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/escudo.png" alt="Escudo da Atlética Fúria XV de Março" width="72" height="72" loading="lazy">
+        <p><strong>AAAE XV de Março · Fúria</strong><br>Associação Atlética Acadêmica das Engenharias da UTFPR, Câmpus Cornélio Procópio.</p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="atletica.html">Atlética</a></li>
+          <li><a href="modalidades.html">Modalidades</a></li>
+          <li><a href="diretoria.html">Diretoria</a></li>
+          <li><a href="noticias.html">Notícias</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:aaae.furia@gmail.com">aaae.furia@gmail.com</a></li>
+          <li>UTFPR · Cornélio Procópio, PR</li>
+          <li><a href="parceiros.html">Seja parceiro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@aaaefuria" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.facebook.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> AAAE XV de Março · Fúria</span>
+      <span>Site desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas Costa</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2"></script>
 </body>
 </html>

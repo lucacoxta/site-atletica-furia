@@ -3,49 +3,113 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Notícias - Fúria</title>
+  <title>Notícias | Atlética Fúria XV de Março</title>
+  <meta name="description" content="Seletivas, treinos, resultados e novidades da Atlética Fúria XV de Março.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Notícias | Atlética Fúria XV de Março">
+  <meta property="og:description" content="Seletivas, treinos, resultados e novidades da Atlética Fúria XV de Março.">
+  <meta property="og:image" content="https://lucacoxta.github.io/site-atletica-furia/docs/preview.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
-<body>
+<body class="page-noticias">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="header">
-    <div class="container header__container">
-      <a href="index.html" class="logo"><img src="img/Escudo - Fúria.png" alt="Logo" class="logo__img"></a>
-      <nav class="main-nav">
-        <a href="index.html" class="main-nav__link">Home</a>
-        <a href="atletica.html" class="main-nav__link">Atlética</a>
-        <a href="modalidades.html" class="main-nav__link">Modalidades</a>
-        <a href="diretoria.html" class="main-nav__link">Diretoria</a>
-        <a href="noticias.html" class="main-nav__link active-link">Notícias</a>
-        <a href="parceiros.html" class="main-nav__link">Parceiros</a>
-        <a href="contato.html" class="main-nav__link">Contato</a>
+    <div class="container header__bar">
+      <a href="index.html" class="brand" aria-label="Fúria XV de Março, página inicial">
+        <img src="img/escudo.png" alt="" width="44" height="44">
+        <span><strong>Fúria</strong> XV de Março</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="atletica.html">Atlética</a>
+        <a href="modalidades.html">Modalidades</a>
+        <a href="diretoria.html">Diretoria</a>
+        <a href="noticias.html" class="is-active" aria-current="page">Notícias</a>
+        <a href="parceiros.html">Parceiros</a>
+        <a href="contato.html">Contato</a>
+        <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="btn btn--primary nav__cta">Seja sócio</a>
       </nav>
-      <div class="header-actions"><a href="https://www.instagram.com/atleticafuriaxv/" class="btn btn--primary" target="_blank">Seja Sócio</a><button id="mobile-menu-button" class="mobile-menu-trigger" aria-label="Abrir menu"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg></button></div>
-    </div>
-    <div id="mobile-menu" class="mobile-menu">
-      <a href="index.html">Home</a><a href="atletica.html">Atlética</a><a href="modalidades.html">Modalidades</a><a href="diretoria.html">Diretoria</a><a href="noticias.html">Notícias</a><a href="parceiros.html">Parceiros</a><a href="contato.html">Contato</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main class="page-main">
-    <section class="page-hero small-hero"><div class="container fade-in"><h1>Notícias</h1><p>Seletivas, avisos, resultados e novidades da Fúria.</p></div></section>
+  <main id="conteudo">
+    <section class="page-hero">
+      <img class="page-hero__bg" src="img/volei.jpg" alt="" aria-hidden="true">
+      <div class="container page-hero__content reveal">
+        <p class="eyebrow">Fique por dentro</p>
+        <h1><span class="hl">Notícias</span></h1>
+        <p>Seletivas, avisos, resultados e novidades da Fúria.</p>
+      </div>
+    </section>
+
     <section class="section">
       <div class="container">
-        <h2 class="section-title">Últimas <span class="highlight">Novidades</span></h2>
-        <p class="section-subtitle">Fique por dentro dos principais destaques da atlética.</p>
         <div class="news-grid">
-          <article class="news-card fade-in"><img src="img/futsal - furia.jpg" alt="Seletiva futsal"><div class="news-card__content"><span class="news-tag">Seletiva</span><h3>Seletiva de Futsal Feminino</h3><p>Participe da seletiva e venha vestir a camisa da Fúria nas próximas competições.</p><a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" class="news-link">Saiba mais</a></div></article>
-          <article class="news-card fade-in"><img src="img/basquete - furia.jpg" alt="Basquete"><div class="news-card__content"><span class="news-tag">Resultado</span><h3>Basquete em destaque</h3><p>Mais uma atuação forte da equipe mostrando união, intensidade e espírito competitivo.</p><a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" class="news-link">Ver postagem</a></div></article>
-          <article class="news-card fade-in"><img src="img/volei - furia (2).jpg" alt="Vôlei"><div class="news-card__content"><span class="news-tag">Treinos</span><h3>Treinos de Vôlei</h3><p>Novos horários e oportunidades para quem quer começar ou voltar para a equipe.</p><a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" class="news-link">Conferir</a></div></article>
+          <article class="news reveal">
+            <img src="img/futsal.jpg" alt="" loading="lazy">
+            <div class="news__body"><span class="tag">Seletiva</span><h3>Seletiva de futsal feminino</h3><p>Participe da seletiva e venha vestir a camisa da Fúria nas próximas competições.</p><a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="link-arrow">Saiba mais <i class="fa-solid fa-arrow-right"></i></a></div>
+          </article>
+          <article class="news reveal">
+            <img src="img/basquete.jpg" alt="" loading="lazy">
+            <div class="news__body"><span class="tag">Resultado</span><h3>Basquete em destaque</h3><p>Mais uma atuação forte da equipe, com união, intensidade e espírito competitivo.</p><a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="link-arrow">Ver postagem <i class="fa-solid fa-arrow-right"></i></a></div>
+          </article>
+          <article class="news reveal">
+            <img src="img/volei.jpg" alt="" loading="lazy">
+            <div class="news__body"><span class="tag">Treinos</span><h3>Treinos de vôlei</h3><p>Novos horários para quem quer começar ou voltar para a equipe.</p><a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="link-arrow">Conferir <i class="fa-solid fa-arrow-right"></i></a></div>
+          </article>
         </div>
+        <p class="center reveal muted">As novidades saem primeiro no <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer">Instagram @atleticafuriaxv</a>.</p>
       </div>
     </section>
   </main>
 
-  <footer class="footer"><div class="container"><div class="copyright">&copy; 2026 AAAE XV de Março - Fúria.</div></div></footer>
-  <script src="script.js"></script>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/escudo.png" alt="Escudo da Atlética Fúria XV de Março" width="72" height="72" loading="lazy">
+        <p><strong>AAAE XV de Março · Fúria</strong><br>Associação Atlética Acadêmica das Engenharias da UTFPR, Câmpus Cornélio Procópio.</p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="atletica.html">Atlética</a></li>
+          <li><a href="modalidades.html">Modalidades</a></li>
+          <li><a href="diretoria.html">Diretoria</a></li>
+          <li><a href="noticias.html">Notícias</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:aaae.furia@gmail.com">aaae.furia@gmail.com</a></li>
+          <li>UTFPR · Cornélio Procópio, PR</li>
+          <li><a href="parceiros.html">Seja parceiro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@aaaefuria" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.facebook.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> AAAE XV de Março · Fúria</span>
+      <span>Site desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas Costa</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2"></script>
 </body>
 </html>

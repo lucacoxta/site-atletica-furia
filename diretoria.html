@@ -3,436 +3,253 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Diretoria - Fúria</title>
+  <title>Diretoria | Atlética Fúria XV de Março</title>
+  <meta name="description" content="Os setores e as pessoas que fazem a Atlética Fúria XV de Março acontecer.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Diretoria | Atlética Fúria XV de Março">
+  <meta property="og:description" content="Os setores e as pessoas que fazem a Atlética Fúria XV de Março acontecer.">
+  <meta property="og:image" content="https://lucacoxta.github.io/site-atletica-furia/docs/preview.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="img/Escudo - Fúria.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
-<body>
+<body class="page-diretoria">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="header">
-    <div class="container header__container">
-      <a href="index.html" class="logo">
-        <img src="img/Escudo - Fúria.png" alt="Logo Atlética Fúria" class="logo__img">
+    <div class="container header__bar">
+      <a href="index.html" class="brand" aria-label="Fúria XV de Março, página inicial">
+        <img src="img/escudo.png" alt="" width="44" height="44">
+        <span><strong>Fúria</strong> XV de Março</span>
       </a>
-
-      <nav class="main-nav">
-        <a href="index.html" class="main-nav__link">Home</a>
-        <a href="atletica.html" class="main-nav__link">Atlética</a>
-        <a href="modalidades.html" class="main-nav__link">Modalidades</a>
-        <a href="diretoria.html" class="main-nav__link active-link">Diretoria</a>
-        <a href="noticias.html" class="main-nav__link">Notícias</a>
-        <a href="parceiros.html" class="main-nav__link">Parceiros</a>
-        <a href="contato.html" class="main-nav__link">Contato</a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="atletica.html">Atlética</a>
+        <a href="modalidades.html">Modalidades</a>
+        <a href="diretoria.html" class="is-active" aria-current="page">Diretoria</a>
+        <a href="noticias.html">Notícias</a>
+        <a href="parceiros.html">Parceiros</a>
+        <a href="contato.html">Contato</a>
+        <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="btn btn--primary nav__cta">Seja sócio</a>
       </nav>
-
-      <div class="header-actions">
-        <a href="https://www.instagram.com/atleticafuriaxv/" class="btn btn--primary" target="_blank" rel="noopener noreferrer">Seja Sócio</a>
-        <button id="mobile-menu-button" class="mobile-menu-trigger" aria-label="Abrir menu">
-          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" width="28" height="28">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-              d="M4 6h16M4 12h16m-7 6h7"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <div id="mobile-menu" class="mobile-menu">
-      <a href="index.html">Home</a>
-      <a href="atletica.html">Atlética</a>
-      <a href="modalidades.html">Modalidades</a>
-      <a href="diretoria.html">Diretoria</a>
-      <a href="noticias.html">Notícias</a>
-      <a href="parceiros.html">Parceiros</a>
-      <a href="contato.html">Contato</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main class="page-main">
-
-    <section class="page-hero small-hero">
-      <div class="container fade-in">
-        <h1>Diretoria</h1>
-        <p>Conheça os membros e setores que fazem a Fúria acontecer.</p>
+  <main id="conteudo">
+    <section class="page-hero">
+      
+      <div class="container page-hero__content reveal">
+        <p class="eyebrow">Quem faz acontecer</p>
+        <h1><span class="hl">Diretoria</span></h1>
+        <p>28 pessoas em 8 setores trabalhando pela Fúria.</p>
       </div>
     </section>
 
-    <section class="section diretoria-section">
+    <section class="section">
       <div class="container">
-        <h2 class="diretoria-title">Diretoria da Fúria</h2>
-        <p class="section-subtitle">
-          Organização por setores para valorizar cada área da atlética e apresentar
-          quem constrói a Fúria todos os dias.
-        </p>
-
-        <!-- PRESIDÊNCIA -->
-        <div class="setor-bloco fade-in">
-          <h3 class="setor-titulo">Presidência</h3>
-          <div class="diretoria-grid">
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/giovana.jpg" alt="Giovana Sena de Carvalho" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Giovana Sena de Carvalho</h3>
-                  <p>Presidente</p>
-                </div>
-              </div>
+        <nav class="chips reveal" aria-label="Setores">
+          <a href="#setor-0">Presidência</a><a href="#setor-1">Secretaria e Tesouraria</a><a href="#setor-2">Marketing</a><a href="#setor-3">Esportes</a><a href="#setor-4">Eventos</a><a href="#setor-5">Patrimônio</a><a href="#setor-6">Torcida</a><a href="#setor-7">Administrativo</a>
+        </nav>
+        <div class="team reveal" id="setor-0">
+          <h3 class="team__title">Presidência <span>2</span></h3>
+          <div class="team__grid">
+            <article class="member">
+              <div class="member__avatar" data-initials="GC" aria-hidden="true"></div>
+              <div><h4>Giovana Sena de Carvalho</h4><p>Presidente</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/louise.jpg" alt="Louise Pacola Peccin" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Louise Pacola Peccin</h3>
-                  <p>Vice-Presidente</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="LP" aria-hidden="true"></div>
+              <div><h4>Louise Pacola Peccin</h4><p>Vice-Presidente</p></div>
             </article>
           </div>
         </div>
-
-        <!-- SECRETARIA E TESOURARIA -->
-        <div class="setor-bloco fade-in">
-          <h3 class="setor-titulo">Secretaria e Tesouraria</h3>
-          <div class="diretoria-grid">
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/caio.jpg" alt="Caio Eiti Sato Martins" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Caio Eiti Sato Martins</h3>
-                  <p>Secretário</p>
-                </div>
-              </div>
+        <div class="team reveal" id="setor-1">
+          <h3 class="team__title">Secretaria e Tesouraria <span>3</span></h3>
+          <div class="team__grid">
+            <article class="member">
+              <div class="member__avatar" data-initials="CM" aria-hidden="true"></div>
+              <div><h4>Caio Eiti Sato Martins</h4><p>Secretário</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/joao-vitor-prado.jpg" alt="João Vitor Prado" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>João Vitor Prado</h3>
-                  <p>1º Tesoureiro</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="JP" aria-hidden="true"></div>
+              <div><h4>João Vitor Prado</h4><p>1º Tesoureiro</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/ana-luiza.jpg" alt="Ana Luiza Siqueira" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Ana Luiza Siqueira</h3>
-                  <p>2ª Tesoureira</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="AS" aria-hidden="true"></div>
+              <div><h4>Ana Luiza Siqueira</h4><p>2ª Tesoureira</p></div>
             </article>
           </div>
         </div>
-
-        <!-- MARKETING -->
-        <div class="setor-bloco fade-in">
-          <h3 class="setor-titulo">Marketing</h3>
-          <div class="diretoria-grid">
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/lucas.jpg" alt="Lucas da Costa Ferreira" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Lucas da Costa Ferreira</h3>
-                  <p>Diretor de Marketing</p>
-                </div>
-              </div>
+        <div class="team reveal" id="setor-2">
+          <h3 class="team__title">Marketing <span>5</span></h3>
+          <div class="team__grid">
+            <article class="member">
+              <div class="member__avatar" data-initials="LF" aria-hidden="true"></div>
+              <div><h4>Lucas da Costa Ferreira</h4><p>Diretor de Marketing</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/vitoria.jpg" alt="Vitória Cláudia Munhoz Pavani" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Vitória Cláudia Munhoz Pavani</h3>
-                  <p>Assessora de Marketing</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="VP" aria-hidden="true"></div>
+              <div><h4>Vitória Cláudia Munhoz Pavani</h4><p>Assessora de Marketing</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/amanda.jpg" alt="Amanda Menezes Tavares" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Amanda Menezes Tavares</h3>
-                  <p>Assessora de Marketing</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="AT" aria-hidden="true"></div>
+              <div><h4>Amanda Menezes Tavares</h4><p>Assessora de Marketing</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/goias.jpg" alt="Goiás" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Goiás</h3>
-                  <p>Assessor de Marketing</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="G" aria-hidden="true"></div>
+              <div><h4>Goiás</h4><p>Assessor de Marketing</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/jessica.jpg" alt="Jéssica Maria Spontone" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Jéssica Maria Spontone</h3>
-                  <p>Assessora de Marketing</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="JS" aria-hidden="true"></div>
+              <div><h4>Jéssica Maria Spontone</h4><p>Assessora de Marketing</p></div>
             </article>
           </div>
         </div>
-
-        <!-- ESPORTES -->
-        <div class="setor-bloco fade-in">
-          <h3 class="setor-titulo">Esportes</h3>
-          <div class="diretoria-grid">
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/higor.jpg" alt="Higor Francisco Donizeti Medeiros" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Higor Francisco Donizeti Medeiros</h3>
-                  <p>Diretor de Esportes Coletivos Masculinos</p>
-                </div>
-              </div>
+        <div class="team reveal" id="setor-3">
+          <h3 class="team__title">Esportes <span>7</span></h3>
+          <div class="team__grid">
+            <article class="member">
+              <div class="member__avatar" data-initials="HM" aria-hidden="true"></div>
+              <div><h4>Higor Francisco Donizeti Medeiros</h4><p>Diretor de Esportes Coletivos Masculinos</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/yasmin.jpg" alt="Yasmin Servilla de França" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Yasmin Servilla de França</h3>
-                  <p>Diretora de Esportes Coletivos Femininos</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="YF" aria-hidden="true"></div>
+              <div><h4>Yasmin Servilla de França</h4><p>Diretora de Esportes Coletivos Femininos</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/pedro-vinicius-rampim.jpg" alt="Pedro Vinícius Rampim" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Pedro Vinícius Rampim</h3>
-                  <p>Diretor de Esportes Individuais</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="PR" aria-hidden="true"></div>
+              <div><h4>Pedro Vinícius Rampim</h4><p>Diretor de Esportes Individuais</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/luis-vitor.jpg" alt="Luís Vítor Pelisson Casagrande" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Luís Vítor Pelisson Casagrande</h3>
-                  <p>Diretor de Esportes</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="LC" aria-hidden="true"></div>
+              <div><h4>Luís Vítor Pelisson Casagrande</h4><p>Diretor de Esportes</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/adryann.jpg" alt="Adryann" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Adryann</h3>
-                  <p>Assessor de Esporte</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="A" aria-hidden="true"></div>
+              <div><h4>Adryann</h4><p>Assessor de Esporte</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/angelica.jpg" alt="Angélica Alessandra" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Angélica Alessandra</h3>
-                  <p>Assessora de Esporte</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="AA" aria-hidden="true"></div>
+              <div><h4>Angélica Alessandra</h4><p>Assessora de Esporte</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/pedro-augusto.jpg" alt="Pedro Augusto Costa Lima" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Pedro Augusto Costa Lima</h3>
-                  <p>Assessor de Esporte</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="PL" aria-hidden="true"></div>
+              <div><h4>Pedro Augusto Costa Lima</h4><p>Assessor de Esporte</p></div>
             </article>
           </div>
         </div>
-
-        <!-- EVENTOS -->
-        <div class="setor-bloco fade-in">
-          <h3 class="setor-titulo">Eventos</h3>
-          <div class="diretoria-grid">
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/ana-guedes.jpg" alt="Ana Guedes" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Ana Guedes</h3>
-                  <p>Diretora de Eventos</p>
-                </div>
-              </div>
+        <div class="team reveal" id="setor-4">
+          <h3 class="team__title">Eventos <span>7</span></h3>
+          <div class="team__grid">
+            <article class="member">
+              <div class="member__avatar" data-initials="AG" aria-hidden="true"></div>
+              <div><h4>Ana Guedes</h4><p>Diretora de Eventos</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/joao-vitor-albuquerque.jpg" alt="João Vítor de Albuquerque Boarato" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>João Vítor de Albuquerque Boarato</h3>
-                  <p>Assessor de Eventos</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="JB" aria-hidden="true"></div>
+              <div><h4>João Vítor de Albuquerque Boarato</h4><p>Assessor de Eventos</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/luanna.jpg" alt="Luanna Gabrielly de Paula Jesus" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Luanna Gabrielly de Paula Jesus</h3>
-                  <p>Assessora de Eventos</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="LJ" aria-hidden="true"></div>
+              <div><h4>Luanna Gabrielly de Paula Jesus</h4><p>Assessora de Eventos</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/thiago.jpg" alt="Thiago Pasquini Fernandes" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Thiago Pasquini Fernandes</h3>
-                  <p>Assessor de Eventos</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="TF" aria-hidden="true"></div>
+              <div><h4>Thiago Pasquini Fernandes</h4><p>Assessor de Eventos</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/pedro-henrique-paludetto.jpg" alt="Pedro Henrique Paludetto" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Pedro Henrique Paludetto</h3>
-                  <p>Assessor de Eventos</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="PP" aria-hidden="true"></div>
+              <div><h4>Pedro Henrique Paludetto</h4><p>Assessor de Eventos</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/marcos-vinicius.jpg" alt="Marcos Vinícius de Oliveira Camargo" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Marcos Vinícius de Oliveira Camargo</h3>
-                  <p>Assessor de Eventos</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="MC" aria-hidden="true"></div>
+              <div><h4>Marcos Vinícius de Oliveira Camargo</h4><p>Assessor de Eventos</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/joao-pedro.jpg" alt="João Pedro Nascimento dos Santos" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>João Pedro Nascimento dos Santos</h3>
-                  <p>Assessor de Eventos</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="JS" aria-hidden="true"></div>
+              <div><h4>João Pedro Nascimento dos Santos</h4><p>Assessor de Eventos</p></div>
             </article>
           </div>
         </div>
-
-        <!-- PATRIMÔNIO -->
-        <div class="setor-bloco fade-in">
-          <h3 class="setor-titulo">Patrimônio</h3>
-          <div class="diretoria-grid">
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/laura.jpg" alt="Laura Azevedo" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Laura Azevedo</h3>
-                  <p>Assessora de Patrimônio</p>
-                </div>
-              </div>
+        <div class="team reveal" id="setor-5">
+          <h3 class="team__title">Patrimônio <span>2</span></h3>
+          <div class="team__grid">
+            <article class="member">
+              <div class="member__avatar" data-initials="LA" aria-hidden="true"></div>
+              <div><h4>Laura Azevedo</h4><p>Assessora de Patrimônio</p></div>
             </article>
-
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/afonso.jpg" alt="Afonso Henrique" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Afonso Henrique</h3>
-                  <p>Diretor de Patrimônio</p>
-                </div>
-              </div>
+            <article class="member">
+              <div class="member__avatar" data-initials="AH" aria-hidden="true"></div>
+              <div><h4>Afonso Henrique</h4><p>Diretor de Patrimônio</p></div>
             </article>
           </div>
         </div>
-
-        <!-- TORCIDA -->
-        <div class="setor-bloco fade-in">
-          <h3 class="setor-titulo">Torcida</h3>
-          <div class="diretoria-grid">
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/leticia.jpg" alt="Letícia Lourenço Bispo dos Santos" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Letícia Lourenço Bispo dos Santos</h3>
-                  <p>Diretora de Torcida</p>
-                </div>
-              </div>
+        <div class="team reveal" id="setor-6">
+          <h3 class="team__title">Torcida <span>1</span></h3>
+          <div class="team__grid">
+            <article class="member">
+              <div class="member__avatar" data-initials="LS" aria-hidden="true"></div>
+              <div><h4>Letícia Lourenço Bispo dos Santos</h4><p>Diretora de Torcida</p></div>
             </article>
           </div>
         </div>
-
-        <!-- ADMINISTRATIVO -->
-        <div class="setor-bloco fade-in">
-          <h3 class="setor-titulo">Administrativo</h3>
-          <div class="diretoria-grid">
-            <article class="diretoria-card">
-              <div class="diretoria-card__top">
-                <img src="img/diretoria/gustavo.jpg" alt="Gustavo Vinícius Vieira Cravo" class="diretoria-card__photo">
-                <div class="diretoria-card__info">
-                  <h3>Gustavo Vinícius Vieira Cravo</h3>
-                  <p>Diretor Administrativo</p>
-                </div>
-              </div>
+        <div class="team reveal" id="setor-7">
+          <h3 class="team__title">Administrativo <span>1</span></h3>
+          <div class="team__grid">
+            <article class="member">
+              <div class="member__avatar" data-initials="GC" aria-hidden="true"></div>
+              <div><h4>Gustavo Vinícius Vieira Cravo</h4><p>Diretor Administrativo</p></div>
             </article>
           </div>
         </div>
-
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-container">
-      <div class="footer-column">
-        <h3>AAAE XV de Março</h3>
-        <p>Atlética Fúria XV de Março — tradição, integração e orgulho universitário.</p>
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/escudo.png" alt="Escudo da Atlética Fúria XV de Março" width="72" height="72" loading="lazy">
+        <p><strong>AAAE XV de Março · Fúria</strong><br>Associação Atlética Acadêmica das Engenharias da UTFPR, Câmpus Cornélio Procópio.</p>
       </div>
-
-      <div class="footer-column">
-        <h3>Links</h3>
+      <div>
+        <h3>Navegação</h3>
         <ul>
           <li><a href="atletica.html">Atlética</a></li>
           <li><a href="modalidades.html">Modalidades</a></li>
+          <li><a href="diretoria.html">Diretoria</a></li>
           <li><a href="noticias.html">Notícias</a></li>
-          <li><a href="contato.html">Contato</a></li>
         </ul>
       </div>
-
-      <div class="footer-column">
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:aaae.furia@gmail.com">aaae.furia@gmail.com</a></li>
+          <li>UTFPR · Cornélio Procópio, PR</li>
+          <li><a href="parceiros.html">Seja parceiro</a></li>
+        </ul>
+      </div>
+      <div>
         <h3>Redes</h3>
-        <div class="social-links">
-          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.youtube.com/@aaaefuria" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
-          <a href="https://www.facebook.com/atleticafuriaxv/?locale=pt_BR" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+        <div class="social">
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@aaaefuria" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.facebook.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
         </div>
       </div>
     </div>
-
-    <div class="container">
-      <div class="copyright">
-        &copy; 2026 AAAE XV de Março - Fúria.
-      </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> AAAE XV de Março · Fúria</span>
+      <span>Site desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas Costa</a></span>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>

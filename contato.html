@@ -3,66 +3,125 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato - Fúria</title>
+  <title>Contato | Atlética Fúria XV de Março</title>
+  <meta name="description" content="Fale com a Atlética Fúria XV de Março: e-mail, Instagram e formulário de contato.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Contato | Atlética Fúria XV de Março">
+  <meta property="og:description" content="Fale com a Atlética Fúria XV de Março: e-mail, Instagram e formulário de contato.">
+  <meta property="og:image" content="https://lucacoxta.github.io/site-atletica-furia/docs/preview.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
-<body>
+<body class="page-contato">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="header">
-    <div class="container header__container">
-      <a href="index.html" class="logo"><img src="img/Escudo - Fúria.png" alt="Logo" class="logo__img"></a>
-      <nav class="main-nav">
-        <a href="index.html" class="main-nav__link">Home</a>
-        <a href="atletica.html" class="main-nav__link">Atlética</a>
-        <a href="modalidades.html" class="main-nav__link">Modalidades</a>
-        <a href="diretoria.html" class="main-nav__link">Diretoria</a>
-        <a href="noticias.html" class="main-nav__link">Notícias</a>
-        <a href="parceiros.html" class="main-nav__link">Parceiros</a>
-        <a href="contato.html" class="main-nav__link active-link">Contato</a>
+    <div class="container header__bar">
+      <a href="index.html" class="brand" aria-label="Fúria XV de Março, página inicial">
+        <img src="img/escudo.png" alt="" width="44" height="44">
+        <span><strong>Fúria</strong> XV de Março</span>
+      </a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="atletica.html">Atlética</a>
+        <a href="modalidades.html">Modalidades</a>
+        <a href="diretoria.html">Diretoria</a>
+        <a href="noticias.html">Notícias</a>
+        <a href="parceiros.html">Parceiros</a>
+        <a href="contato.html" class="is-active" aria-current="page">Contato</a>
+        <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="btn btn--primary nav__cta">Seja sócio</a>
       </nav>
-      <div class="header-actions"><a href="https://www.instagram.com/atleticafuriaxv/" class="btn btn--primary" target="_blank">Seja Sócio</a><button id="mobile-menu-button" class="mobile-menu-trigger" aria-label="Abrir menu"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" width="28" height="28"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg></button></div>
-    </div>
-    <div id="mobile-menu" class="mobile-menu">
-      <a href="index.html">Home</a><a href="atletica.html">Atlética</a><a href="modalidades.html">Modalidades</a><a href="diretoria.html">Diretoria</a><a href="noticias.html">Notícias</a><a href="parceiros.html">Parceiros</a><a href="contato.html">Contato</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main class="page-main">
-    <section class="page-hero small-hero"><div class="container fade-in"><h1>Contato</h1><p>Entre em contato com a Atlética Fúria.</p></div></section>
-    <section class="section">
-      <div class="container">
-        <div class="contact-page-grid">
-          <div class="contact-box fade-in">
-            <h2>Fale com a Fúria</h2>
-            <p><strong>Local:</strong> UTFPR - Campus Cornélio Procópio, PR</p>
-            <p><strong>Email:</strong> aaae.furia@gmail.com</p>
-            <p><strong>Instagram:</strong> @atleticafuriaxv</p>
-            <div class="social-links">
-              <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank"><i class="fab fa-instagram"></i></a>
-              <a href="https://www.youtube.com/@aaaefuria" target="_blank"><i class="fab fa-youtube"></i></a>
-              <a href="https://www.facebook.com/atleticafuriaxv/?locale=pt_BR" target="_blank"><i class="fab fa-facebook-f"></i></a>
-            </div>
-          </div>
+  <main id="conteudo">
+    <section class="page-hero">
+      
+      <div class="container page-hero__content reveal">
+        <p class="eyebrow">Fale com a gente</p>
+        <h1><span class="hl">Contato</span></h1>
+        <p>Dúvidas, parcerias, eventos ou quer entrar para a Fúria? Manda mensagem.</p>
+      </div>
+    </section>
 
-          <div class="contact-box fade-in">
-            <h2>Mensagem</h2>
-            <form class="contact-form">
-              <input type="text" placeholder="Seu nome">
-              <input type="email" placeholder="Seu e-mail">
-              <input type="text" placeholder="Assunto">
-              <textarea placeholder="Sua mensagem"></textarea>
-              <button type="button" class="btn btn--primary">Enviar</button>
-            </form>
-          </div>
+    <section class="section">
+      <div class="container contact">
+        <div class="contact__info reveal">
+          <h2>Canais da Fúria</h2>
+          <ul class="channels">
+            <li><i class="fa-solid fa-location-dot"></i><div><strong>Local</strong><span>UTFPR · Câmpus Cornélio Procópio, PR</span></div></li>
+            <li><i class="fa-solid fa-envelope"></i><div><strong>E-mail</strong><a href="mailto:aaae.furia@gmail.com">aaae.furia@gmail.com</a></div></li>
+            <li><i class="fa-brands fa-instagram"></i><div><strong>Instagram</strong><a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer">@atleticafuriaxv</a></div></li>
+            <li><i class="fa-brands fa-youtube"></i><div><strong>YouTube</strong><a href="https://www.youtube.com/@aaaefuria" target="_blank" rel="noopener noreferrer">@aaaefuria</a></div></li>
+          </ul>
+          <p class="muted">Quer entrar para uma equipe? Veja os <a href="modalidades.html#entrar">contatos de cada modalidade</a>.</p>
         </div>
+        <form class="form reveal" id="form-contato" novalidate>
+          <h2>Mande uma mensagem</h2>
+          <label>Nome<input name="nome" type="text" autocomplete="name" required></label>
+          <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+          <label>Assunto
+            <select name="assunto">
+              <option>Quero ser sócio</option>
+              <option>Quero entrar em uma modalidade</option>
+              <option>Parceria e patrocínio</option>
+              <option>Eventos</option>
+              <option>Outro assunto</option>
+            </select>
+          </label>
+          <label>Mensagem<textarea name="mensagem" rows="5" required></textarea></label>
+          <button type="submit" class="btn btn--primary">Enviar mensagem</button>
+          <p class="form__note" role="status">Ao enviar, seu aplicativo de e-mail abre com a mensagem pronta.</p>
+        </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer"><div class="container"><div class="copyright">&copy; 2026 AAAE XV de Março - Fúria.</div></div></footer>
-  <script src="script.js"></script>
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/escudo.png" alt="Escudo da Atlética Fúria XV de Março" width="72" height="72" loading="lazy">
+        <p><strong>AAAE XV de Março · Fúria</strong><br>Associação Atlética Acadêmica das Engenharias da UTFPR, Câmpus Cornélio Procópio.</p>
+      </div>
+      <div>
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="atletica.html">Atlética</a></li>
+          <li><a href="modalidades.html">Modalidades</a></li>
+          <li><a href="diretoria.html">Diretoria</a></li>
+          <li><a href="noticias.html">Notícias</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:aaae.furia@gmail.com">aaae.furia@gmail.com</a></li>
+          <li>UTFPR · Cornélio Procópio, PR</li>
+          <li><a href="parceiros.html">Seja parceiro</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <div class="social">
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@aaaefuria" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.facebook.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> AAAE XV de Março · Fúria</span>
+      <span>Site desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas Costa</a></span>
+    </div>
+  </footer>
+
+  <script src="script.js?v=2"></script>
 </body>
 </html>

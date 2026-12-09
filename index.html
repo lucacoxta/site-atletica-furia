@@ -3,194 +3,169 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Atlética Fúria XV de Março - Home</title>
+  <title>Atlética Fúria XV de Março</title>
+  <meta name="description" content="Site oficial da Atlética Fúria XV de Março, da UTFPR Cornélio Procópio: modalidades, diretoria, eventos e como fazer parte.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Atlética Fúria XV de Março">
+  <meta property="og:description" content="Site oficial da Atlética Fúria XV de Março, da UTFPR Cornélio Procópio: modalidades, diretoria, eventos e como fazer parte.">
+  <meta property="og:image" content="https://lucacoxta.github.io/site-atletica-furia/docs/preview.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
-<body>
+<body class="page-index">
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="header">
-    <div class="container header__container">
-      <a href="index.html" class="logo">
-        <img src="img/Escudo - Fúria.png" alt="Logo" class="logo__img">
+    <div class="container header__bar">
+      <a href="index.html" class="brand" aria-label="Fúria XV de Março, página inicial">
+        <img src="img/escudo.png" alt="" width="44" height="44">
+        <span><strong>Fúria</strong> XV de Março</span>
       </a>
-
-      <nav class="main-nav">
-        <a href="index.html" class="main-nav__link active-link">Home</a>
-        <a href="atletica.html" class="main-nav__link">Atlética</a>
-        <a href="modalidades.html" class="main-nav__link">Modalidades</a>
-        <a href="diretoria.html" class="main-nav__link">Diretoria</a>
-        <a href="noticias.html" class="main-nav__link">Notícias</a>
-        <a href="parceiros.html" class="main-nav__link">Parceiros</a>
-        <a href="contato.html" class="main-nav__link">Contato</a>
+      <nav class="nav" id="menu" aria-label="Menu principal">
+        <a href="index.html" class="is-active" aria-current="page">Início</a>
+        <a href="atletica.html">Atlética</a>
+        <a href="modalidades.html">Modalidades</a>
+        <a href="diretoria.html">Diretoria</a>
+        <a href="noticias.html">Notícias</a>
+        <a href="parceiros.html">Parceiros</a>
+        <a href="contato.html">Contato</a>
+        <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="btn btn--primary nav__cta">Seja sócio</a>
       </nav>
-
-      <div class="header-actions">
-        <a href="https://www.instagram.com/atleticafuriaxv/" class="btn btn--primary" target="_blank">Seja Sócio</a>
-        <button id="mobile-menu-button" class="mobile-menu-trigger" aria-label="Abrir menu">
-          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" width="28" height="28">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
-          </svg>
-        </button>
-      </div>
-    </div>
-
-    <div id="mobile-menu" class="mobile-menu">
-      <a href="index.html">Home</a>
-      <a href="atletica.html">Atlética</a>
-      <a href="modalidades.html">Modalidades</a>
-      <a href="diretoria.html">Diretoria</a>
-      <a href="noticias.html">Notícias</a>
-      <a href="parceiros.html">Parceiros</a>
-      <a href="contato.html">Contato</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
-  <main>
-    <section class="banner">
-      <video playsinline autoplay muted loop id="bg-video">
-        <source src="img/Swift Glitch Logo_free (1).mp4" type="video/mp4">
-      </video>
-      <div class="banner-content fade-in">
-        <span class="banner-badge">Desde 2009</span>
-        <h1 class="banner-content__title">Atlética Fúria XV de Março</h1>
-        <p>Orgulho, tradição, raça e integração universitária representando a UTFPR-CP.</p>
-        <div class="banner-actions">
-          <a href="atletica.html" class="btn btn--primary">Conheça a Fúria</a>
-          <a href="modalidades.html" class="btn btn--outline">Ver Modalidades</a>
+  <main id="conteudo">
+    <section class="hero">
+      <img class="hero__bg" src="img/volei.jpg" alt="Equipe de vôlei da Fúria comemorando em quadra">
+      <div class="hero__shade"></div>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow eyebrow--pill">UTFPR · Cornélio Procópio · desde 2009</p>
+          <h1>Atlética Fúria <span>XV de Março</span></h1>
+          <p class="hero__lead">Esporte, integração e orgulho universitário. Há mais de 15 anos, a camisa amarela representa os estudantes da UTFPR-CP dentro e fora das quadras.</p>
+          <div class="actions">
+            <a href="modalidades.html" class="btn btn--primary">Quero jogar pela Fúria</a>
+            <a href="atletica.html" class="btn btn--ghost">Conheça a história</a>
+          </div>
         </div>
+        <img class="hero__crest" src="img/escudo.png" alt="Escudo da Atlética Fúria XV de Março" width="420" height="420">
       </div>
-    </section>
-
-    <!-- CALOURADA DESTAQUE -->
-    <section class="calourada-destaque">
-      <div class="calourada-overlay"></div>
-
-      <div class="container calourada-content fade-in">
-        <span class="calourada-badge">EVENTO OFICIAL</span>
-
-        <h2>CALOURADA FÚRIA</h2>
-        <h1>DE VOLTA PARA 2016</h1>
-
-        <p class="calourada-data"> 28 de Março</p>
-
-        <div class="countdown countdown--premium">
-          <div class="countdown-box">
-            <span id="dias">00</span>
-            <p>Dias</p>
-          </div>
-          <div class="countdown-box">
-            <span id="horas">00</span>
-            <p>Horas</p>
-          </div>
-          <div class="countdown-box">
-            <span id="minutos">00</span>
-            <p>Min</p>
-          </div>
-          <div class="countdown-box">
-            <span id="segundos">00</span>
-            <p>Seg</p>
-          </div>
-        </div>
-
-        <p class="calourada-desc">
-          A maior calourada da Fúria está chegando. Prepare-se para uma noite histórica,
-          cheia de nostalgia, energia e muita loucura.
-        </p>
-
-        <div class="calourada-actions">
-          <a href="#" class="btn btn--primary">Garantir ingresso</a>
-          <a href="#explore-site" class="btn btn--outline">Ver mais</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="explore-site">
       <div class="container">
-        <h2 class="section-title">Explore o <span class="highlight">Site</span></h2>
-        <p class="section-subtitle">Navegue pelas páginas da atlética e conheça nossa história, equipes, diretoria, notícias e parceiros.</p>
-        <div class="preview-grid">
-          <a href="atletica.html" class="preview-card fade-in"><i class="fa-solid fa-shield-halved"></i><h3>Atlética</h3><p>História, missão e essência da Fúria.</p></a>
-          <a href="modalidades.html" class="preview-card fade-in"><i class="fa-solid fa-futbol"></i><h3>Modalidades</h3><p>Conheça os esportes que representam a atlética.</p></a>
-          <a href="diretoria.html" class="preview-card fade-in"><i class="fa-solid fa-users"></i><h3>Diretoria</h3><p>Todos os setores organizados de forma premium.</p></a>
-          <a href="noticias.html" class="preview-card fade-in"><i class="fa-solid fa-bullhorn"></i><h3>Notícias</h3><p>Seletivas, avisos e resultados da Fúria.</p></a>
-          <a href="parceiros.html" class="preview-card fade-in"><i class="fa-solid fa-handshake"></i><h3>Parceiros</h3><p>Quem fortalece a caminhada da Fúria.</p></a>
-          <a href="contato.html" class="preview-card fade-in"><i class="fa-solid fa-envelope"></i><h3>Contato</h3><p>Entre em contato com a atlética.</p></a>
+        <ul class="stats">
+          <li><strong>2009</strong><span>ano de fundação</span></li>
+          <li><strong>12</strong><span>modalidades</span></li>
+          <li><strong>8</strong><span>setores na diretoria</span></li>
+          <li><strong>1</strong><span>camisa amarela</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Em quadra</p>
+          <h2>Vista a camisa da <span class="hl">Fúria</span></h2>
+          <p>Do futsal ao xadrez, tem espaço para quem quer competir, evoluir e viver a atlética de verdade.</p>
+        </header>
+        <div class="sports">
+          <a class="sport reveal" href="modalidades.html"><img src="img/futsal.jpg" alt="Jogo de futsal da Fúria" loading="lazy"><span>Futsal</span></a>
+          <a class="sport reveal" href="modalidades.html"><img src="img/basquete.jpg" alt="Atleta da Fúria arremessando no basquete" loading="lazy"><span>Basquete</span></a>
+          <a class="sport reveal" href="modalidades.html"><img src="img/volei.jpg" alt="Equipe de vôlei da Fúria" loading="lazy"><span>Vôlei</span></a>
+        </div>
+        <p class="center reveal"><a class="link-arrow" href="modalidades.html">Ver as 12 modalidades <i class="fa-solid fa-arrow-right"></i></a></p>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container event reveal">
+        <img class="event__img" src="img/calourada-2016.jpg" alt="Arte da Calourada Fúria: De volta para 2016" loading="lazy">
+        <div class="event__text">
+          <p class="eyebrow">Eventos</p>
+          <h2>Calourada Fúria: <span class="hl">De volta para 2016</span></h2>
+          <p>A calourada de 28 de março de 2026 levou a galera de volta para 2016, com muita nostalgia, energia e a recepção dos novos alunos do jeito que só a Fúria sabe fazer.</p>
+          <p>Festas, jogos e ações da atlética são anunciados primeiro no Instagram. Siga para não perder o próximo.</p>
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="btn btn--primary"><i class="fa-brands fa-instagram"></i> Seguir @atleticafuriaxv</a>
         </div>
       </div>
     </section>
 
-    <section class="section cta-section">
-      <div class="container cta-box fade-in">
-        <h2>Faça parte da Fúria</h2>
-        <p>Seja atleta, parceiro, apoiador ou sócio e fortaleça ainda mais o esporte universitário da UTFPR-CP.</p>
-        <div class="cta-actions">
-          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" class="btn btn--primary">Instagram Oficial</a>
-          <a href="contato.html" class="btn btn--outline">Fale Conosco</a>
+    <section class="section">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Explore</p>
+          <h2>Tudo sobre a <span class="hl">Fúria</span></h2>
+        </header>
+        <div class="tiles">
+          <a href="atletica.html" class="tile reveal"><i class="fa-solid fa-shield-halved"></i><h3>Atlética</h3><p>História, missão e valores da Fúria.</p></a>
+          <a href="modalidades.html" class="tile reveal"><i class="fa-solid fa-futbol"></i><h3>Modalidades</h3><p>Os esportes e quem procurar para entrar no time.</p></a>
+          <a href="diretoria.html" class="tile reveal"><i class="fa-solid fa-users"></i><h3>Diretoria</h3><p>Os setores e as pessoas que fazem a atlética acontecer.</p></a>
+          <a href="noticias.html" class="tile reveal"><i class="fa-solid fa-bullhorn"></i><h3>Notícias</h3><p>Seletivas, treinos e resultados.</p></a>
+          <a href="parceiros.html" class="tile reveal"><i class="fa-solid fa-handshake"></i><h3>Parceiros</h3><p>Quem caminha junto com a Fúria.</p></a>
+          <a href="contato.html" class="tile reveal"><i class="fa-solid fa-envelope"></i><h3>Contato</h3><p>Fale com a diretoria.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container cta reveal">
+        <img class="cta__rino" src="img/rino.png" alt="" aria-hidden="true">
+        <div>
+          <h2>Faça parte da Fúria</h2>
+          <p>Seja atleta, sócio, parceiro ou torcedor e fortaleça o esporte universitário da UTFPR-CP.</p>
+        </div>
+        <div class="actions">
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" class="btn btn--dark">Seja sócio</a>
+          <a href="contato.html" class="btn btn--outline-dark">Fale com a gente</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-container">
-      <div class="footer-column">
-        <h3>AAAE XV de Março</h3>
-        <p>Atlética Fúria XV de Março — tradição, integração e orgulho universitário.</p>
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="img/escudo.png" alt="Escudo da Atlética Fúria XV de Março" width="72" height="72" loading="lazy">
+        <p><strong>AAAE XV de Março · Fúria</strong><br>Associação Atlética Acadêmica das Engenharias da UTFPR, Câmpus Cornélio Procópio.</p>
       </div>
-
-      <div class="footer-column">
-        <h3>Links</h3>
+      <div>
+        <h3>Navegação</h3>
         <ul>
           <li><a href="atletica.html">Atlética</a></li>
           <li><a href="modalidades.html">Modalidades</a></li>
           <li><a href="diretoria.html">Diretoria</a></li>
+          <li><a href="noticias.html">Notícias</a></li>
         </ul>
       </div>
-
-      <div class="footer-column">
+      <div>
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:aaae.furia@gmail.com">aaae.furia@gmail.com</a></li>
+          <li>UTFPR · Cornélio Procópio, PR</li>
+          <li><a href="parceiros.html">Seja parceiro</a></li>
+        </ul>
+      </div>
+      <div>
         <h3>Redes</h3>
-        <div class="social-links">
-          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.youtube.com/@aaaefuria" target="_blank"><i class="fab fa-youtube"></i></a>
-          <a href="https://www.facebook.com/atleticafuriaxv/?locale=pt_BR" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <div class="social">
+          <a href="https://www.instagram.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.youtube.com/@aaaefuria" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="https://www.facebook.com/atleticafuriaxv/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
         </div>
       </div>
     </div>
-
-    <div class="container">
-      <div class="copyright">&copy; 2026 AAAE XV de Março - Fúria.</div>
+    <div class="container footer__bottom">
+      <span>&copy; <span data-year>2026</span> AAAE XV de Março · Fúria</span>
+      <span>Site desenvolvido por <a href="https://lucacoxta.github.io" target="_blank" rel="noopener noreferrer">Lucas Costa</a></span>
     </div>
   </footer>
 
-  <script src="script.js"></script>
-
-  <script>
-    const dataEvento = new Date("2026-03-28T23:59:59").getTime();
-
-    const contador = setInterval(() => {
-      const agora = new Date().getTime();
-      const distancia = dataEvento - agora;
-
-      if (distancia <= 0) {
-        clearInterval(contador);
-        document.querySelector(".countdown--premium").innerHTML =
-          '<div class="countdown-live">🔥 O EVENTO CHEGOU 🔥</div>';
-        return;
-      }
-
-      const dias = Math.floor(distancia / (1000 * 60 * 60 * 24));
-      const horas = Math.floor((distancia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const minutos = Math.floor((distancia % (1000 * 60 * 60)) / (1000 * 60));
-      const segundos = Math.floor((distancia % (1000 * 60)) / 1000);
-
-      document.getElementById("dias").textContent = String(dias).padStart(2, "0");
-      document.getElementById("horas").textContent = String(horas).padStart(2, "0");
-      document.getElementById("minutos").textContent = String(minutos).padStart(2, "0");
-      document.getElementById("segundos").textContent = String(segundos).padStart(2, "0");
-    }, 1000);
-  </script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
