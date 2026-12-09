@@ -2,7 +2,7 @@
 
 Site oficial da **Atlética Fúria XV de Março**, da UTFPR Campus Cornélio Procópio. Reúne a história, as modalidades, a diretoria, as notícias e os parceiros da atlética em um só lugar, com a identidade visual preta e amarela da Fúria.
 
-**Acesse:** https://lucacoxta.github.io/site-atletica-furia/
+**[Visitar site ↗](https://lucacoxta.github.io/site-atletica-furia/)**
 
 ![Página inicial do site da Atlética Fúria XV de Março](docs/preview.jpg)
 
