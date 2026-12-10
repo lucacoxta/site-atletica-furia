@@ -13,9 +13,9 @@
   <link rel="icon" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body class="page-index">
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -42,23 +42,24 @@
   </header>
 
   <main id="conteudo">
-    <section class="hero">
-      <img class="hero__bg" src="img/volei.jpg" alt="Equipe de vôlei da Fúria comemorando em quadra">
-      <div class="hero__shade"></div>
-      <div class="container hero__grid">
-        <div class="hero__text">
-          <p class="eyebrow eyebrow--pill">UTFPR · Cornélio Procópio · desde 2009</p>
-          <h1>Atlética Fúria <span>XV de Março</span></h1>
-          <p class="hero__lead">Esporte, integração e orgulho universitário. Há mais de 15 anos, a camisa amarela representa os estudantes da UTFPR-CP dentro e fora das quadras.</p>
+    <section class="poster">
+      <div class="container poster__grid">
+        <div class="poster__text">
+          <p class="eyebrow eyebrow--dark">UTFPR · Cornélio Procópio · desde 2009</p>
+          <h1 class="poster__title"><span class="sr">Atlética </span><span>Fúria</span> <span class="poster__o">XV</span><span class="sr"> de Março</span></h1>
+          <p class="poster__lead">A atlética das Engenharias da UTFPR Cornélio Procópio. Há mais de 15 anos vestindo amarelo dentro e fora das quadras.</p>
           <div class="actions">
-            <a href="modalidades.html" class="btn btn--primary">Quero jogar pela Fúria</a>
-            <a href="atletica.html" class="btn btn--ghost">Conheça a história</a>
+            <a href="modalidades.html" class="btn btn--dark">Quero jogar pela Fúria</a>
+            <a href="atletica.html" class="btn btn--outline-dark">Conheça a história</a>
           </div>
         </div>
-        <img class="hero__crest" src="img/escudo.png" alt="Escudo da Atlética Fúria XV de Março" width="420" height="420">
+        <figure class="poster__foto">
+          <img src="img/volei.jpg" alt="Equipe de vôlei da Fúria comemorando em quadra">
+        </figure>
+        <img class="poster__rino" src="img/rino.png" alt="" aria-hidden="true">
       </div>
       <div class="container">
-        <ul class="stats">
+        <ul class="stats stats--dark">
           <li><strong>2009</strong><span>ano de fundação</span></li>
           <li><strong>12</strong><span>modalidades</span></li>
           <li><strong>8</strong><span>setores na diretoria</span></li>
@@ -66,18 +67,19 @@
         </ul>
       </div>
     </section>
+    <div class="ticker" aria-hidden="true"><div class="ticker__track"><span>Futcampo</span><i>✦</i><span>Futsal</span><i>✦</i><span>Handebol</span><i>✦</i><span>Vôlei</span><i>✦</i><span>Vôlei de areia</span><i>✦</i><span>Basquete</span><i>✦</i><span>Atletismo</span><i>✦</i><span>Tênis de mesa</span><i>✦</i><span>Tênis de campo</span><i>✦</i><span>Natação</span><i>✦</i><span>Judô</span><i>✦</i><span>Xadrez</span><i>✦</i><span>Bateria Furiosa</span><i>✦</i><span>Futcampo</span><i>✦</i><span>Futsal</span><i>✦</i><span>Handebol</span><i>✦</i><span>Vôlei</span><i>✦</i><span>Vôlei de areia</span><i>✦</i><span>Basquete</span><i>✦</i><span>Atletismo</span><i>✦</i><span>Tênis de mesa</span><i>✦</i><span>Tênis de campo</span><i>✦</i><span>Natação</span><i>✦</i><span>Judô</span><i>✦</i><span>Xadrez</span><i>✦</i><span>Bateria Furiosa</span><i>✦</i></div></div>
 
     <section class="section">
       <div class="container">
         <header class="section__head reveal">
           <p class="eyebrow">Em quadra</p>
-          <h2>Vista a camisa da <span class="hl">Fúria</span></h2>
+          <h2>Vista a <span class="hl">camisa</span></h2>
           <p>Do futsal ao xadrez, tem espaço para quem quer competir, evoluir e viver a atlética de verdade.</p>
         </header>
         <div class="sports">
-          <a class="sport reveal" href="modalidades.html"><img src="img/futsal.jpg" alt="Jogo de futsal da Fúria" loading="lazy"><span>Futsal</span></a>
-          <a class="sport reveal" href="modalidades.html"><img src="img/basquete.jpg" alt="Atleta da Fúria arremessando no basquete" loading="lazy"><span>Basquete</span></a>
-          <a class="sport reveal" href="modalidades.html"><img src="img/volei.jpg" alt="Equipe de vôlei da Fúria" loading="lazy"><span>Vôlei</span></a>
+          <a class="sport reveal" href="modalidades.html"><img src="img/futsal.jpg" alt="Jogo de futsal da Fúria" loading="lazy"><em>01 / 12</em><span>Futsal</span></a>
+          <a class="sport reveal" href="modalidades.html"><img src="img/basquete.jpg" alt="Atleta da Fúria arremessando no basquete" loading="lazy"><em>02 / 12</em><span>Basquete</span></a>
+          <a class="sport reveal" href="modalidades.html"><img src="img/volei.jpg" alt="Equipe de vôlei da Fúria" loading="lazy"><em>03 / 12</em><span>Vôlei</span></a>
         </div>
         <p class="center reveal"><a class="link-arrow" href="modalidades.html">Ver as 12 modalidades <i class="fa-solid fa-arrow-right"></i></a></p>
       </div>
