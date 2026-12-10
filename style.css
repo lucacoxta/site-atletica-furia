@@ -418,3 +418,49 @@ html, body { overflow-x: clip; }
   .ticker span { font-size: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) { .ticker__track { animation: none; } }
+
+/* ---------- Pôster em tudo (v4) ---------- */
+:root { --r: 8px; }
+.poster__crest { justify-self: center; width: min(440px, 100%); filter: drop-shadow(10px 14px 0 rgba(0,0,0,.85)); animation: float 6s ease-in-out infinite; }
+
+/* Seções de destaque viram blocos amarelos */
+.section--dark { background: var(--yellow); border-block: 0; color: #000; }
+.section--dark h2 { color: #000; }
+.section--dark .timeline h3, .section--dark .contact-card h3 { color: #fff; }
+.section--dark .eyebrow { color: #000; }
+.section--dark .hl { color: transparent; -webkit-text-stroke: 2px #000; }
+.section--dark .section__head p, .section--dark .event__text p { color: #1a1600; }
+.section--dark .btn--primary { background: #000; color: var(--yellow); box-shadow: none; }
+.section--dark .btn--primary:hover { background: #1c1c1c; }
+.section--dark .event__img { border: 4px solid #000; box-shadow: 12px 12px 0 #000; }
+.section--dark .timeline li, .section--dark .contact-card { background: #0a0a0a; border-color: #000; }
+.section--dark .timeline span { background: var(--yellow); }
+.section--dark .quote { background: #0a0a0a; color: #f1f0ec; border-left-color: #fff; border-radius: 0 var(--r) var(--r) 0; }
+.section--dark .quote b { color: var(--yellow); }
+
+/* Títulos de seção com faixa amarela */
+.section__head h2 { position: relative; }
+.team__title { font-size: 2.4rem; border-bottom: 3px solid var(--yellow); }
+.team__title span { background: var(--yellow); color: #000; }
+
+/* Cards: quinas retas e hover amarelo */
+.value, .cat, .partner, .news, .member, .contact__info, .form { border-radius: var(--r); }
+.value, .cat, .partner, .member { transition: background .25s, border-color .25s, transform .25s var(--ease); }
+.value:hover, .partner:hover, .member:hover { background: var(--yellow); border-color: var(--yellow); transform: translateY(-4px); }
+.value:hover h3, .value:hover p, .value:hover i,
+.partner:hover h3, .partner:hover p,
+.member:hover h4, .member:hover p { color: #000; }
+.member:hover .member__avatar { background: #000; }
+.member:hover .member__avatar::before { color: var(--yellow); }
+.news:hover { border-color: var(--yellow); }
+.news__body h3, .partner h3, .value h3, .cat h3 { font-size: 1.9rem; }
+.cat > i, .channels i { background: var(--yellow); color: #000; border-radius: 6px; }
+.value i, .tile i { color: var(--yellow); }
+.chips a { border-radius: 6px; text-transform: uppercase; font-size: .78rem; font-weight: 700; letter-spacing: .06em; }
+.chips a:hover { background: var(--yellow); color: #000; border-color: var(--yellow); }
+.sport, .tile, .event__img { border-radius: var(--r); }
+.cta { border-radius: var(--r); }
+.cta h2 { color: #000; }
+.form input, .form select, .form textarea { border-radius: 6px; }
+.tag { border-radius: 4px; }
+@media (max-width: 820px) { .poster__crest { width: 220px; justify-self: start; order: -1; } }
